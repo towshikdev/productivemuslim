@@ -1,0 +1,9 @@
+
+{
+  "name": "The Productive Muslim",
+  "description": "High Performance Productivity Ecosystem",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "packageId": "com.productivemuslim.app"
+}
